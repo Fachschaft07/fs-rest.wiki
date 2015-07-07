@@ -1,1 +1,0 @@
-## /meals/{location}/all
