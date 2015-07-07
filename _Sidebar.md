@@ -1,5 +1,4 @@
 * [Home](https://github.com/Fachschaft07/fs-rest/wiki)
-* [Supported Formats](https://github.com/Fachschaft07/fs-rest/wiki/SupportedFormats)
 * [Paths](https://github.com/Fachschaft07/fs-rest/wiki/Paths)
   * [Exams](https://github.com/Fachschaft07/fs-rest/wiki/exams)
   * [Jobs](https://github.com/Fachschaft07/fs-rest/wiki/jobs)
