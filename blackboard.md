@@ -2,7 +2,7 @@
 
 Type | Params | Input
 -----|-------------|---------------------------
-Query | location | PASING / LOTHSTR
+Query | search | User input text...
 
 > The **author**, **teachers** and **groups** field will be replaced by an more specific object
 
