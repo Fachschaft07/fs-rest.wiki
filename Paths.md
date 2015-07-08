@@ -1,7 +1,7 @@
 - [x] [/rest/api/blackboard/entry](blackboard)
 - [x] [/rest/api/calendar/termin](termin)
 - [x] [/rest/api/calendar/holiday](holiday)
-- [ ] [/rest/api/calendar/exam](exam)
+- [x] [/rest/api/calendar/exam](exam)
 - [ ] [/rest/api/calendar/timetable](timetable)
 - [x] [/rest/api/job](job)
 - [x] [/rest/api/publicTransport](publicTransport)
