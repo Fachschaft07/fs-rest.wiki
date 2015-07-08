@@ -2,10 +2,10 @@
 
 Type | Params | Input
 -----|-------------|---------------------------
-Query | module | The name of a module.
+Query | module | The name of a module-code.
 Query | study | The study type. (e.g. IF, IB, IC,...)
 
-### Sample Result for /rest/api/calendar/exam?module=Compiler
+### Sample Result for /rest/api/calendar/exam?module=compiler
 
 ```json
 [
