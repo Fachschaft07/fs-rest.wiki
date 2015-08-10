@@ -3,6 +3,7 @@
 Type | Params | Input
 -----|-------------|---------------------------
 Query | search | User input text...
+Query | id     | Job ID
 
 > The **contact** field will be replaced by an more specific person object
 
