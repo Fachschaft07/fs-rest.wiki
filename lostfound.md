@@ -4,8 +4,6 @@ Type | Params | Input
 -----|-------------|---------------------------
 Query | search | User input text...
 
-> The **contact** field will be replaced by an more specific person object
-
 ### Sample Result for /rest/api/lostandfound?search=USB
 
 ```json
