@@ -5,7 +5,7 @@
 - [x] [/rest/api/calendar/timetable](timetable)
 - [x] [/rest/api/room](room)
 - [x] [/rest/api/job](job)
-- [x] [/rest/api/lostfound](lostfound)
+- [ ] [/rest/api/lostfound](lostfound)
 - [x] [/rest/api/publicTransport](publicTransport)
 - [x] [/rest/api/meal](meal)
 - [x] [/rest/api/fs/presence](presence)
