@@ -6,7 +6,7 @@
 - [x] [/rest/api/room](room)
 - [x] [/rest/api/jobs](jobs)
 - [x] [/rest/api/job](job)
-- [ ] [/rest/api/lostfound](lostfound)
+- [x] [/rest/api/lostfound](lostfound)
 - [x] [/rest/api/publicTransport](publicTransport)
 - [x] [/rest/api/meal](meal)
 - [x] [/rest/api/fs/presence](presence)
