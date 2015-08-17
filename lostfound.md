@@ -1,10 +1,10 @@
-# /rest/api/lostandfound
+# /rest/api/lostfound
 
 Type | Params | Input
 -----|-------------|---------------------------
 Query | search | User input text...
 
-### Sample Result for /rest/api/lostandfound?search=USB
+### Sample Result for /rest/api/lostfound?search=USB
 
 ```json
 [
