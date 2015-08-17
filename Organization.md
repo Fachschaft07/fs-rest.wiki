@@ -2,6 +2,7 @@
 Raumsuche:
 Hin: Wochentag (z.B. mo) Uhrzeit (z.B. 08:15)
 Zurück: 
+```json
 [
 	{
 		"name": R2.018,
@@ -12,6 +13,7 @@ Zurück:
 		....
 	}
 ]
+```
 
 TODO:
 	- Uhrzeit flexibel
@@ -22,6 +24,7 @@ TODO:
 Job:
 	Hin: Nix
 	Zurück: 
+```json
 	[
 		{
 			"title": "3D Software Developer",
@@ -38,6 +41,7 @@ Job:
 			...
 		}
 	]
+```
 TODO:
 	- Format in description ändern
 	
@@ -46,6 +50,7 @@ TODO:
 MVV:
 	Hin: PASING oder LOTHSTR
 	Zurück: 
+```json
 	[
 		{
 			"line":"22"
@@ -56,6 +61,7 @@ MVV:
 			....
 		}
 	]
+```
 
 TODO:
 	- DONE
@@ -66,11 +72,12 @@ Modul Katalog:
 	Hin: id
 	
 	Zurück:
+```json
 	{
-		"Name": "Betriebssysteme II",
-		"Credits": 5,
-		"SWS": 4,
-		"Verantwortlicher": {
+		"name": "Betriebssysteme II",
+		"credits": 5,
+		"sws": 4,
+		"responsible": {
 							"id": "nischwitzalfred",
 							"lastName": "Nischwitz",
 							"firstName": "Alfred",
@@ -106,6 +113,7 @@ Modul Katalog:
 							}
 						] 
 	}
+```
 	
 TODO: Feld id hinzufügen (AUCH AUF GITHUB)
 
@@ -114,6 +122,7 @@ TODO: Feld id hinzufügen (AUCH AUF GITHUB)
 News:
 	Hin: nix
 	Zurück:
+```json
 	[
 		{
 			"title": "hansdampf",
@@ -125,12 +134,14 @@ News:
 			....
 		}
 	]
+```
 	
 ========================================================================
 
 Schwarzes Brett:
 	Hin: nix
 	Zurück:
+```json
 	[
 		{
 			"id": "abgabevonbachelorarbeiten",
@@ -170,6 +181,7 @@ Schwarzes Brett:
 			....
 		}
 	]
+```
 
 TODO: Serialisieren
 
@@ -178,6 +190,7 @@ TODO: Serialisieren
 Mensa:
 	Hin: MENSA_LOTHSTRASSE
 	Zurück:
+```json
 	[
 		{
 			"date": timestamp,
@@ -189,6 +202,7 @@ Mensa:
 			....
 		}
 	]
+```
 TODO:
 	- Fehlermeldung in Ferien
 	
@@ -198,6 +212,7 @@ Stundenplan:
 	Erstellen:
 		Hin: Studiengruppe (if1a)
 		Zurück: 
+```json
 		[
 			{
 				"moduleID": "irgendwieID",
@@ -214,10 +229,12 @@ Stundenplan:
 				....
 			}
 		]
+```
 	
 	Speichern:
 	Hin: moduleID, teacherID, PK-Gruppe
 	Zurück:
+```json
 		[
 			{
 				"day": "MONDAY",
@@ -237,6 +254,7 @@ Stundenplan:
 				....
 			}
 		]
+```
 
 
 ========================================================================
@@ -245,6 +263,7 @@ Lost&Found:
 
 	Hin: nix
 	Zurück:
+```json
 		[
 			{
 				"subject": "USB-Stick mit RSA ScureID",
@@ -254,13 +273,14 @@ Lost&Found:
 				...
 			}
 		]
-
+```
 
 ========================================================================
 
 FS-Presence:
 	Hin: nix
 	Zurück:
+```json
 		[
 			{
 				"name": "Fabio",
@@ -270,3 +290,4 @@ FS-Presence:
 				...
 			}
 		]
+```
