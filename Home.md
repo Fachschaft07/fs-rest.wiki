@@ -1,19 +1,19 @@
 # FS-Rest
 
 ## Features
-- [x] [Blackboard](http://fi.cs.hm.edu/fi/rest/public/news)
-- [x] [Termine](http://fi.cs.hm.edu/fi/rest/public/termin)
-- [x] [Holidays](http://fi.cs.hm.edu/fi/rest/public/termin)
-- [x] [Exams](http://fi.cs.hm.edu/fi/rest/public/exam/date)
-- [x] [Timetable](http://fi.cs.hm.edu/fi/rest/public/timetable/group)
-- [ ] [Module Catalog](http://fi.cs.hm.edu/fi/rest/public/modul)
-- [ ] [Prof Search/Person Search](http://fi.cs.hm.edu/fi/rest/public/person)
-- [x] [Room Search](http://fi.cs.hm.edu/fi/rest/public/timetable/room)
-- [x] [Job Offers](http://fi.cs.hm.edu/fi/rest/public/job)
-- [x] [MVV](http://www.mvg-live.de/ims/dfiStaticAnzeige.svc?haltestelle=Hochschule+M%fcnchen+%28Lothstra%dfe%29&tram=checked)
-- [x] [Lost & Found](http://fi.cs.hm.edu/fi/rest/public/lostfound)
-- [x] [FS Presence](http://fs.cs.hm.edu/presence/?app=true)
-- [ ] FS News
+- [x] Blackboard - [Website](http://fi.cs.hm.edu/fi/rest/public/news.xml)
+- [x] Termine - [Website](http://fi.cs.hm.edu/fi/rest/public/termin.xml)
+- [x] Holidays - [Website](http://fi.cs.hm.edu/fi/rest/public/termin.xml)
+- [x] Exams - [Website](http://fi.cs.hm.edu/fi/rest/public/exam/date.xml)
+- [x] Timetable - [Website](http://fi.cs.hm.edu/fi/rest/public/timetable/group.xml)
+- [ ] Module Catalog - [Website](http://fi.cs.hm.edu/fi/rest/public/modul.xml)
+- [ ] Prof Search/Person Search - [Website](http://fi.cs.hm.edu/fi/rest/public/person.xml)
+- [x] Room Search - [Website](http://fi.cs.hm.edu/fi/rest/public/timetable/room.xml)
+- [x] Job Offers - [Website](http://fi.cs.hm.edu/fi/rest/public/job.xml)
+- [x] MVV - [Website](http://www.mvg-live.de/ims/dfiStaticAnzeige.svc?haltestelle=Hochschule+M%fcnchen+%28Lothstra%dfe%29&tram=checked)
+- [x] Lost & Found - [Website](http://fi.cs.hm.edu/fi/rest/public/lostfound.xml)
+- [x] FS Presence - [Website](http://fs.cs.hm.edu/presence/?app=true)
+- [ ] FS News - [Website]()
 
 ## Paths
 - [/rest/api/blackboard/entry](blackboard)
