@@ -14,6 +14,7 @@
 - [x] Lost & Found - [Website](http://fi.cs.hm.edu/fi/rest/public/lostfound.xml)
 - [x] FS Presence - [Website](http://fs.cs.hm.edu/presence/?app=true)
 - [ ] FS News - [Website]()
+- [ ] Building Opening Hours (Pasing/Lothstrasse) - [Website]()
 
 ## Paths
 - [/rest/api/blackboard/entry](blackboard)
