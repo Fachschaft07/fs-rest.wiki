@@ -25,7 +25,7 @@
 - [/rest/api/room](room)
 - [/rest/api/jobs](jobs)
 - [/rest/api/job](job)
-- [/rest/api/lostfound](lostandfound)
+- [/rest/api/lostandfound](lostandfound)
 - [/rest/api/publicTransport](publicTransport)
 - [/rest/api/meal](meal)
 - [/rest/api/fs/presence](presence)
