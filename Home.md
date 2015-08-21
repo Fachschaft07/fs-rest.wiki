@@ -23,7 +23,6 @@
 - [/rest/api/calendar/exam](exam)
 - [/rest/api/calendar/timetable](timetable)
 - [/rest/api/room](room)
-- [/rest/api/jobs](jobs)
 - [/rest/api/job](job)
 - [/rest/api/lostandfound](lostandfound)
 - [/rest/api/publicTransport](publicTransport)
