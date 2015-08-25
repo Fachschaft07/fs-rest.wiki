@@ -17,6 +17,21 @@
 - [ ] Building Opening Hours (Pasing/Lothstrasse) - [Website]()
 
 ## Paths
+### Version 0.6 (PREVIEW)
+- /rest/api/{version}/
+- [/rest/api/1/blackboard](blackboard)
+- [/rest/api/1/calendar/termin](termin)
+- [/rest/api/1/calendar/holiday](holiday)
+- [/rest/api/1/calendar/exam](exam)
+- [/rest/api/1/timetable/module?group={group}](timetable)
+- [/rest/api/1/room](room)
+- [/rest/api/1/job](job)
+- [/rest/api/1/lostandfound](lostandfound)
+- [/rest/api/1/publicTransport](publicTransport)
+- [/rest/api/1/meal](meal)
+- [/rest/api/1/fs/presence](presence)
+
+### Version 0.5
 - [/rest/api/blackboard/entry](blackboard)
 - [/rest/api/calendar/termin](termin)
 - [/rest/api/calendar/holiday](holiday)
