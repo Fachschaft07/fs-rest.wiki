@@ -44,5 +44,6 @@
 - [/rest/api/meal](meal)
 - [/rest/api/fs/presence](presence)
 
-## Meetings
+## News
+* [2015-08-28](2015-08-28)
 * [2015-08-18](2015-08-18)
