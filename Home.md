@@ -24,6 +24,7 @@
 - [/rest/api/1/calendar/holiday](holiday)
 - [/rest/api/1/calendar/exam](exam)
 - [/rest/api/1/timetable/module?group={group}](timetable)
+- [/rest/api/1/module](module)
 - [/rest/api/1/room](room)
 - [/rest/api/1/job](job)
 - [/rest/api/1/lostandfound](lostandfound)
