@@ -12,7 +12,7 @@
 - [x] Lost & Found - [Website](http://fi.cs.hm.edu/fi/rest/public/lostfound.xml)
 - [x] FS Presence - [Website](http://fs.cs.hm.edu/presence/?app=true)
 - [ ] Module Catalog - [Website](http://fi.cs.hm.edu/fi/rest/public/modul.xml)
-- [ ] Prof Search/Person Search - [Website](http://fi.cs.hm.edu/fi/rest/public/person.xml)
+- [x] Prof Search/Person Search - [Website](http://fi.cs.hm.edu/fi/rest/public/person.xml)
 - [x] FS News - [Website](http://fs.cs.hm.edu/category/news)
 - [ ] Building Opening Hours (Pasing/Lothstrasse) - [Website]()
 
@@ -24,7 +24,8 @@
 - [/rest/api/1/calendar/holiday](holiday)
 - [/rest/api/1/calendar/exam](exam)
 - [/rest/api/1/timetable/module?group={group}](timetable)
-- [/rest/api/1/module](module)
+- [/rest/api/1/modules](module)
+- [/rest/api/1/module?id={moduleID}](module)
 - [/rest/api/1/room](room)
 - [/rest/api/1/job](job)
 - [/rest/api/1/lostandfound](lostandfound)
