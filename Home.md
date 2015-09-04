@@ -13,7 +13,7 @@
 - [x] FS Presence - [Website](http://fs.cs.hm.edu/presence/?app=true)
 - [ ] Module Catalog - [Website](http://fi.cs.hm.edu/fi/rest/public/modul.xml)
 - [ ] Prof Search/Person Search - [Website](http://fi.cs.hm.edu/fi/rest/public/person.xml)
-- [ ] FS News - [Website]()
+- [x] FS News - [Website](http://fs.cs.hm.edu/category/news)
 - [ ] Building Opening Hours (Pasing/Lothstrasse) - [Website]()
 
 ## Paths
@@ -31,6 +31,7 @@
 - [/rest/api/1/publicTransport](publicTransport)
 - [/rest/api/1/meal](meal)
 - [/rest/api/1/fs/presence](presence)
+- [/rest/api/1/fs/news](news)
 
 ### Version 0.5
 - [/rest/api/blackboard/entry](blackboard)
