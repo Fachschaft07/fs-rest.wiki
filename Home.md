@@ -11,7 +11,7 @@
 - [x] MVV - [Website](http://www.mvg-live.de/ims/dfiStaticAnzeige.svc?haltestelle=Hochschule+M%fcnchen+%28Lothstra%dfe%29&tram=checked)
 - [x] Lost & Found - [Website](http://fi.cs.hm.edu/fi/rest/public/lostfound.xml)
 - [x] FS Presence - [Website](http://fs.cs.hm.edu/presence/?app=true)
-- [ ] Module Catalog - [Website](http://fi.cs.hm.edu/fi/rest/public/modul.xml)
+- [x] Module Catalog - [Website](http://fi.cs.hm.edu/fi/rest/public/modul.xml)
 - [x] Prof Search/Person Search - [Website](http://fi.cs.hm.edu/fi/rest/public/person.xml)
 - [x] FS News - [Website](http://fs.cs.hm.edu/category/news)
 - [ ] Building Opening Hours (Pasing/Lothstrasse) - [Website]()
