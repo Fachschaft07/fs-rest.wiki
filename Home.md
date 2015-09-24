@@ -35,17 +35,17 @@
 - [/rest/api/1/fs/news](news)
 
 ### Version 0.5
-- [/rest/api/blackboard/entry](blackboard)
-- [/rest/api/calendar/termin](termin)
-- [/rest/api/calendar/holiday](holiday)
-- [/rest/api/calendar/exam](exam)
-- [/rest/api/calendar/timetable](timetable)
-- [/rest/api/room](room)
-- [/rest/api/job](job)
-- [/rest/api/lostandfound](lostandfound)
-- [/rest/api/publicTransport](publicTransport)
-- [/rest/api/meal](meal)
-- [/rest/api/fs/presence](presence)
+- [/rest/api/blackboard/entry](v0.5 blackboard)
+- [/rest/api/calendar/termin](v0.5 termin)
+- [/rest/api/calendar/holiday](v0.5 holiday)
+- [/rest/api/calendar/exam](v0.5 exam)
+- [/rest/api/calendar/timetable](v0.5 timetable)
+- [/rest/api/room](v0.5 room)
+- [/rest/api/job](v0.5 job)
+- [/rest/api/lostandfound](v0.5 lostandfound)
+- [/rest/api/publicTransport](v0.5 publicTransport)
+- [/rest/api/meal](v0.5 meal)
+- [/rest/api/fs/presence](v0.5 presence)
 
 ## News
 * [2015-08-28](2015-08-28)
