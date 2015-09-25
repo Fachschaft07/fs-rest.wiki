@@ -16,25 +16,29 @@
 - [x] FS News - [Website](http://fs.cs.hm.edu/category/news)
 - [ ] Building Opening Hours (Pasing/Lothstrasse) - [Website]()
 
-## Paths
-### Version 0.6 (PREVIEW)
-- /rest/api/{version}/
-- [/rest/api/1/blackboard](blackboard)
-- [/rest/api/1/calendar/termin](termin)
-- [/rest/api/1/calendar/holiday](holiday)
-- [/rest/api/1/calendar/exam](exam)
-- [/rest/api/1/timetable/module?group={group}](timetable)
-- [/rest/api/1/modules](module)
-- [/rest/api/1/module?id={moduleID}](module)
-- [/rest/api/1/room](room)
-- [/rest/api/1/job](job)
-- [/rest/api/1/lostandfound](lostandfound)
-- [/rest/api/1/publicTransport](publicTransport)
-- [/rest/api/1/meal](meal)
-- [/rest/api/1/fs/presence](presence)
-- [/rest/api/1/fs/news](news)
 
-### Version 0.5
+## Version 0.6
+- /rest/api/{version}/
+- [/rest/api/1/blackboard](v0.6 blackboard)
+- [/rest/api/1/calendar/termin](v0.6 calendar termin)
+- [/rest/api/1/calendar/holiday](v0.6 calendar holiday)
+- [/rest/api/1/exam](v0.6 exam)
+- [/rest/api/1/fs/presence](v0.6 fs presence)
+- [/rest/api/1/fs/news](v0.6 fs news)
+- [/rest/api/1/job](v0.6 job)
+- [/rest/api/1/lostandfound](v0.6 lostandfound)
+- [/rest/api/1/meal](v0.6 meal)
+- [/rest/api/1/modules](v0.6 modules)
+- [/rest/api/1/module](v0.6 module)
+- [/rest/api/1/persons](v0.6 persons)
+- [/rest/api/1/person](v0.6 person)
+- [/rest/api/1/publicTransport](v0.6 publicTransport)
+- [/rest/api/1/room](v0.6 room)
+- [/rest/api/1/timetable/modules](v0.6 timetable modules)
+- [/rest/api/1/timetable/lessons](v0.6 timetable lessons)
+
+## Ôlder Versions
+# V0.5
 - [/rest/api/blackboard/entry](v0.5 blackboard)
 - [/rest/api/calendar/termin](v0.5 termin)
 - [/rest/api/calendar/holiday](v0.5 holiday)
