@@ -24,6 +24,7 @@
 - [/rest/api/1/exam](v0.6 exam)
 - [/rest/api/1/fs/presence](v0.6 fs presence)
 - [/rest/api/1/fs/news](v0.6 fs news)
+- [/rest/api/1/jobs](v0.6 jobs)
 - [/rest/api/1/job](v0.6 job)
 - [/rest/api/1/lostandfound](v0.6 lostandfound)
 - [/rest/api/1/meal](v0.6 meal)
